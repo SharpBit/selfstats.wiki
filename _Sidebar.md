@@ -1,0 +1,1 @@
+Join the [SharpBit discord server](https://discord.gg/9NjbQCd) for more help!
