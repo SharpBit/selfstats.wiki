@@ -1,4 +1,4 @@
-Made for [selfstats.py](https://github.com/SharpBit/selfstats)! Image credit: [Garcia1008](https://github.com/Garcia1008)
+Made for [selfstats.py](https://github.com/SharpBit/selfstats)!
 
 First you need to create an account for [Heroku](https://dashboard.heroku.com) and [Github](https://github.com)
 
