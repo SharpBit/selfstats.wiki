@@ -11,7 +11,7 @@ Go to [SharpBit/selfstats](https://github.com/SharpBit/selfstats) and click on *
 
 # Selfbot setup tutorial with Heroku
 
-Create an Account with [Heroku](https://dashboard.heroku.com). Image help: [Make a Heroku Account](https://imgur.com/a/gvwOv)
+Create an Account with [Heroku](https://dashboard.heroku.com). Image help: [Make a Heroku Account](https://gyazo.com/bc66067fc90273c2fb8a5de794ea7b4b)
 
 Then go to [Heroku Dashboard](https://dashboard.heroku.com)
 
