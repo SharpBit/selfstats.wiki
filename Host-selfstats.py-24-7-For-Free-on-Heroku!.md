@@ -42,4 +42,4 @@ Example 2: Prefix: `stats.` Type: `stats.ping`
 
 To **update** the selfbot, in your forked repo(repository), go to settings, scroll down, and click delete repo. Type in the repo name(selfstats) to delete, then refork the repo. In your heroku app, go to deploy and under GitHub, click disconnect. Refresh the page. Connect to GitHub again and redeploy. You have updated the selfbot! I recommend you join the [SharpBit](https://discord.gg/9NjbQCd) discord server to stay tuned with when you should update the bot and all the new commands I am implementing into the selfbot. You can decide when it will be worthwhile to refork the bot to get newer, cooler, and updated commands.
 
-For more help, join the official [SharpBit](https://discord.gg/9NjbQCd) discord server and ask me(Jason#1510)-Nickname is `SharpBit`
+For more help, join the official [SharpBit](https://discord.gg/9NjbQCd) discord server and ask me (SharpBit#1510)
