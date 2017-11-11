@@ -28,7 +28,7 @@ Image help: [Entering a Clash Royale Tag](https://gyazo.com/e206c217dd18eb050221
 
 Then go to the deploy tab and click github. Image help: [Deploy tab](https://gyazo.com/7dca91e4a04c9f47cee15d23cc7b4103)
 
-If you did everything correctly, type **selfbot** in the search bar and search for it. It should appear as **your_name/selfstats**. Click connect. Image help: [Connecting the repo](https://gyazo.com/7c52b7c766869fba9d2ca0eddfb1fdf4)
+If you did everything correctly, type **selfstats** in the search bar and search for it. It should appear as **your_name/selfstats**. Click connect. Image help: [Connecting the repo](https://gyazo.com/7c52b7c766869fba9d2ca0eddfb1fdf4)
 
 Once you finish that, select the **master** branch and click **Automatic Deploy**. Then scroll down a little and under **Manual Deploy**, choose the **master** branch, then click **Manual Deploy** Image help: [Auto and Manual Deploy](https://gyazo.com/076ce7251615f326afb9dd16b1ec9155) *If everything is done correctly, a green tick should appear at the end.* [Confirmation](https://gyazo.com/2d3a7a2b27a1e0fa0da2a96a14908840)
 
